@@ -156,8 +156,8 @@ function configHTML(domain, token) {
     <p>
         配置查询：
         <input type="text" id="keyword">
-        <button type="button" onclick="viewDocument()">查看文档内容</button>
-        <button type="button" onclick="copyDocumentURL()">复制文档地址</button>
+        <button type="button" onclick="viewDocument()">查看配置</button>
+        <button type="button" onclick="copyDocumentURL()">复制地址</button>
     </p>
 
     <script>
