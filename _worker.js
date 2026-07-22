@@ -141,7 +141,7 @@ function configHTML(domain, token) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CF-Workers-TEXT2KV 配置信息</title>
+    <title>配置信息</title>
     <style>
         body {
             width: 35em;
@@ -151,12 +151,11 @@ function configHTML(domain, token) {
     </style>
 </head>
 <body>
-    <h1>TEXT2KV 配置信息</h1>
+    <h1>配置信息</h1>
 
     <p>
-        服务域名: ${domain}<br><br>
-        在线文档查询:<br>
-        https://${domain}/<input type="text" id="keyword" placeholder="请输入要查询的文档">?token=***
+        配置查询：
+        <input type="text" id="keyword">
         <button type="button" onclick="viewDocument()">查看文档内容</button>
         <button type="button" onclick="copyDocumentURL()">复制文档地址</button>
     </p>
