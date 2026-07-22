@@ -12,13 +12,13 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
 
 1. **设置 TOKEN 变量**
 
-  - 为了增加安全性,您需要设置一个 TOKEN 变量,作为访问文件的密钥。在 Cloudflare Workers 的环境变量设置中,添加一个名为 `TOKEN` 的变量,并为其赋予一个安全的值。
+  - 添加一个名为 `TOKEN` 的变量,并为其赋予一个安全的值。
   - 默认 TOKEN 为：`passwd`
 
 
 2. **创建 KV 命名空间**
 
-  在您的 Cloudflare Workers 项目中,创建一个新的 `KV` 命名空间,用于存储文本文件。记下这个 KV 命名空间的名称,因为您需要将它绑定到 Workers 上。
+  创建一个新的 `KV` 命名空间,用于存储文本文件。记下这个 KV 命名空间的名称,因为您需要将它绑定到 Workers 上。
 
 
 3. **访问配置页面**
