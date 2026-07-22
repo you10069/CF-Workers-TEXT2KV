@@ -153,9 +153,13 @@ function configHTML(domain, token) {
 <body>
     <h1>配置信息</h1>
 
+    <p>配置查询：</p>
+
     <p>
-        配置查询：
-        <input type="text" id="keyword">
+        <input type="text" id="keyword" style="width: 100%; box-sizing: border-box;">
+    </p>
+
+    <p>
         <button type="button" onclick="viewDocument()">查看配置</button>
         <button type="button" onclick="copyDocumentURL()">复制地址</button>
     </p>
