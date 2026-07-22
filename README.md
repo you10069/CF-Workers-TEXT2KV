@@ -8,7 +8,7 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
 - **通过 URL 读取文件**: 只需通过构造合适的 URL,就可以读取存储在 KV 中的文本文件内容。
 - **安全访问控制**: 通过设置 token 参数,可以限制只有拥有正确密钥的请求才能访问您的文件。
 
-## 使用说明 [部署教程](https://youtu.be/crln7SNrEbQ)
+## 使用说明
 
 1. **部署到 Cloudflare Workers**
 
