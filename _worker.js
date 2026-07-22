@@ -48,17 +48,16 @@ export default {
                 ? url.pathname.substring(1)
                 : url.pathname;
 
-            switch (fileName) {
-                case 'config':
-                case mytoken:
-                    return createResponse(
-                        configHTML(url.hostname, mytoken),
-                        200,
-                        { 'Content-Type': 'text/html; charset=UTF-8' }
-                    );
-                default:
-                    return await readFile(env.KV, fileName);
+            // 与第一版一致：/config?token=TOKEN 和 /TOKEN 都进入查询页面
+            if (fileName === 'config' || fileName === mytoken) {
+                return createResponse(
+                    configHTML(url.hostname, mytoken),
+                    200,
+                    { 'Content-Type': 'text/html; charset=UTF-8' }
+                );
             }
+
+            return await readFile(env.KV, fileName);
         } catch (error) {
             console.error('Worker internal error:', error);
             return createResponse('Internal Server Error', 500);
