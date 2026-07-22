@@ -29,9 +29,9 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
 
   - 你的项目配置页则为：
      ```url
-     https://txt.cmliussss.workers.dev/config?token=passwd
-     或
      https://txt.cmliussss.workers.dev/passwd
+     或
+     https://txt.cmliussss.workers.dev/config?token=passwd
      ```
 
 
