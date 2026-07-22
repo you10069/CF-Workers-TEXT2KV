@@ -18,7 +18,7 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
 
 2. **创建 KV 命名空间**
 
-    创建一个新的 `KV` 命名空间,将它绑定到 Workers 上，用于存储文本文件。
+  - 创建一个新的 `KV` 命名空间,将它绑定到 Workers 上，用于存储文本文件。
 
 
 3. **访问配置页面**
