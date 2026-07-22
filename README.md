@@ -37,26 +37,10 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
      https://txt.cmliussss.workers.dev/passwd
      ```
 
-5. **使用辅助脚本上传文件**
-
-  - Windows 用户可以下载 `update.bat` 脚本,然后执行 `update.bat 文件名` 来上传本地文件到 KV。
-  - Linux 用户可以下载 `update.sh` 脚本,执行 `./update.sh 文件名` 来上传本地文件。
-  - **注意：因为URL长度限制，如果保存内容过长则只能通过直接编辑`KV`对应文件内容来实现大文件的修改保存。**
-
-6. **通过 URL 访问文件**
+5. **通过 URL 访问文件**
 
 例如 您的workers项目域名为：`txt.cmliussss.workers.dev` , token值为 `test` , 需要访问的文件名为 `ip.txt`；
   - 构造 URL 的格式为 `https://您的Workers域名/文件名?token=您的TOKEN`。您就可以在浏览器中查看该文件的内容了。
   - 你的访问地址则为： `https://txt.cmliussss.workers.dev/ip.txt?token=test`。
 
-7. **简单的更新文件内容**
 
-  要更新某个文件的内容,可以使用 URL 查询参数 `text` 或 `b64` 来指定新的文本内容或 Base64 编码后的内容。URL 的格式为:
-  ```url
-  https://您的Workers域名/文件名?token=您的TOKEN&text=新文本内容
-  或
-  https://您的Workers域名/文件名?token=您的TOKEN&b64=Base64编码的新文本内容
-  ```
-Workers 会自动将新内容存储到对应的文件中。
-
-通过这个无服务器应用,您可以方便地在 Cloudflare 的分布式网络上存储和管理文本文件,同时享受高性能和安全可靠的优势。欢迎使用 CF-Workers-TEXT2KV!
