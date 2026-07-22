@@ -26,7 +26,7 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
     例如 您的workers项目域名为：`txt.cmliussss.workers.dev` , token值为 `passwd`；
   - 访问 `https://您的Workers域名/您的TOKEN`
   - 或   `https://您的Workers域名/config?token=您的TOKEN`
-  - 您将看到一个配置页面
+
   - 你的项目配置页则为：
      ```url
      https://txt.cmliussss.workers.dev/config?token=passwd
