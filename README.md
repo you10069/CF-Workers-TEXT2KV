@@ -13,7 +13,7 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
 1. **设置 TOKEN 变量**
 
   - 添加一个名为 `TOKEN` 的变量,并为其赋予一个安全的值。
-  - 默认 TOKEN 为：`passwd`
+  - 默认 `TOKEN` 为：`passwd`
 
 
 2. **创建 KV 命名空间**
