@@ -10,20 +10,18 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
 
 ## 使用说明
 
-1. **部署到 Cloudflare Workers**
+1. **设置 TOKEN 变量**
 
-  将项目代码部署到您的 Cloudflare Workers 服务。您需要先在 Cloudflare 上创建一个 Workers 项目,然后将 `worker.js` 文件的内容复制粘贴到 Workers 编辑器中。
+  - 为了增加安全性,您需要设置一个 TOKEN 变量,作为访问文件的密钥。在 Cloudflare Workers 的环境变量设置中,添加一个名为 `TOKEN` 的变量,并为其赋予一个安全的值。
+  - 默认 TOKEN 为：`passwd`
+
 
 2. **创建 KV 命名空间**
 
   在您的 Cloudflare Workers 项目中,创建一个新的 `KV` 命名空间,用于存储文本文件。记下这个 KV 命名空间的名称,因为您需要将它绑定到 Workers 上。
 
-3. **设置 TOKEN 变量**
 
-  - 为了增加安全性,您需要设置一个 TOKEN 变量,作为访问文件的密钥。在 Cloudflare Workers 的环境变量设置中,添加一个名为 `TOKEN` 的变量,并为其赋予一个安全的值。
-  - 默认 TOKEN 为：`passwd`
-
-4. **访问配置页面**
+3. **访问配置页面**
 
 例如 您的workers项目域名为：`txt.cmliussss.workers.dev` , token值为 `passwd`；
   - 访问 `https://您的Workers域名/config?token=您的TOKEN` 或 `https://您的Workers域名/您的TOKEN`，您将看到一个配置页面，其中包含了使用说明和下载脚本的链接。
@@ -34,10 +32,10 @@ CF-Workers-TEXT2KV 是一个在 Cloudflare Workers 上运行的无服务器应�
      https://txt.cmliussss.workers.dev/passwd
      ```
 
-5. **通过 URL 访问文件**
+
+4. **通过 URL 访问文件**
 
 例如 您的workers项目域名为：`txt.cmliussss.workers.dev` , token值为 `test` , 需要访问的文件名为 `ip.txt`；
   - 构造 URL 的格式为 `https://您的Workers域名/文件名?token=您的TOKEN`。您就可以在浏览器中查看该文件的内容了。
   - 你的访问地址则为： `https://txt.cmliussss.workers.dev/ip.txt?token=test`。
-
 
